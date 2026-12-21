@@ -1,0 +1,83 @@
+{
+  "username": "QHuy1202",
+  "name": "Quoc Huy",
+  "role": "Full-Stack Developer",
+  "location": "Đà Nẵng, Vietnam",
+  "website": "https://tnquochuy10.id.vn/",
+  "photo": {
+    "file": "assets/avatar.jpg",
+    "crop": [88, 56, 196],
+    "mask": [[0,34],[2,31],[6,28],[12,26],[10,23],[9,17],[10,13],[12,9],[16,7],[20,6],[23,7],[25,7],[28,10],[31,13],[31,19],[30,24],[29,26],[35,27],[39,29],[40,30],[40,40],[0,40]],
+    "backgroundTolerance": 0
+  },
+  "about": [
+    {"message":"build: animate my GitHub profile with SVG","date":"Dec 2026"},
+    {"message":"learn: sync SkyShift with weather and Spotify","date":"Dec 2026"},
+    {"message":"feat: scan receipts and suggest expenses in MeMe","date":"Nov 2026"},
+    {"message":"init: study software engineering at Duy Tan University","date":"2023"}
+  ],
+  "stack": [
+    "JavaScript", "TypeScript", "Java", "C++", "C#", "React", "Vue.js", "Next.js",
+    "HTML5", "CSS3", "Node.js", "Express.js", "MySQL", "MongoDB", "Docker", "Git"
+  ],
+  "projects": [
+    {
+      "name": "MotionVault",
+      "url": "https://github.com/QHuy1202/MotionVault",
+      "description": "Live Windows wallpapers that change with the weather, time of day and music.",
+      "language": "JavaScript", "tags": ["Canvas", "Spotify"], "art": "mountains"
+    },
+    {
+      "name": "meme-app",
+      "url": "https://github.com/duyvinh09/meme-app",
+      "description": "A shared expense tracker that reads receipts and suggests totals and categories.",
+      "language": "Dart", "tags": ["Flutter", "OCR"], "art": "receipt"
+    },
+    {
+      "name": "noah-unified-commerce",
+      "url": "https://github.com/NamLe1808/noah-unified-commerce",
+      "description": "Retail services that process orders, track inventory and generate reports.",
+      "language": "Python", "tags": ["API", "Microservices"], "art": "boxes"
+    },
+    {
+      "name": "QHuy1202",
+      "url": "https://github.com/QHuy1202/QHuy1202",
+      "description": "This profile turns GitHub activity into a grid of animated, self-contained SVG cards.",
+      "language": "JavaScript", "tags": ["Node.js", "SVG"], "art": "code"
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/tnqu_huy/",
+    "GitHub": "https://github.com/QHuy1202",
+    "LinkedIn": "https://www.linkedin.com/in/huy-tran-nguyen-quoc-92854044a/",
+    "Email": "mailto:tnquochuy10@gmail.com"
+  },
+  "colors": {
+    "light": {
+      "card": "#F4F7FB",
+      "border": "#D8E3F0",
+      "text": "#24364C",
+      "muted": "#586E86",
+      "squares": [
+        "#E5EDF6",
+        "#CDDEF0",
+        "#A2C3E5",
+        "#709CCB",
+        "#426E9E"
+      ]
+    },
+    "dark": {
+      "card": "#111923",
+      "border": "#263548",
+      "text": "#DFE9F5",
+      "muted": "#9BAFC5",
+      "squares": [
+        "#1D2A3B",
+        "#2D4662",
+        "#42658B",
+        "#6894C2",
+        "#A2C8EF"
+      ]
+    }
+  }
+}
